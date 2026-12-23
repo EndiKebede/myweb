@@ -191,3 +191,20 @@ figcaption{font-size:14px; color:var(--muted); margin-top:8px; max-width:70ch}
   .plate{padding:20px 18px 18px; margin-right:calc(-1 * var(--gutter)); margin-left:calc(-1 * var(--gutter)); border-left:0; border-right:0; max-width:none}
   .intro .bio p, .intro .bio p:first-child{font-size:18px}
 }
+
+/* ---------- news: a dated chronology, so dates sit in their own column ---------- */
+.news{list-style:none; margin:0; padding:0}
+.news > li{display:grid; grid-template-columns:118px minmax(0,1fr); column-gap:24px; padding:0 0 18px; margin:0 0 18px; border-bottom:1px solid var(--rule)}
+.news > li:last-child{border-bottom:0; margin-bottom:0; padding-bottom:0}
+.news time{color:var(--fallow); font-weight:600; font-size:15px; padding-top:2px}
+.news .item{max-width:66ch}
+.news .item strong{font-weight:600}
+.more{margin:22px 0 0}
+
+/* honors */
+.honors > li{display:grid; grid-template-columns:118px minmax(0,1fr); column-gap:24px}
+.honors .yr{color:var(--muted); font-size:15px; padding-top:1px}
+
+@media (max-width: 760px){
+  .news > li, .honors > li{grid-template-columns:1fr; row-gap:2px}
+}
