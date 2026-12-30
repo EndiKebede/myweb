@@ -208,3 +208,9 @@ figcaption{font-size:14px; color:var(--muted); margin-top:8px; max-width:70ch}
 @media (max-width: 760px){
   .news > li, .honors > li{grid-template-columns:1fr; row-gap:2px}
 }
+
+/* "What I've built" inside the intro */
+.intro .bio .built-head{font:600 21px/1.3 var(--serif); margin:1.6em 0 .6em}
+.intro .bio .built{margin:0 0 1.4em; padding-left:1.1em; max-width:62ch}
+.intro .bio .built li{margin:0 0 .7em; font:400 17.5px/1.6 var(--serif)}
+.intro .bio .built li::marker{color:var(--pivot)}
